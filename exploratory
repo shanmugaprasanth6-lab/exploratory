@@ -1,0 +1,26 @@
+
+              Experience Based Testing,
+
+       1, Experienced based Technique;
+
+                *Experience based testing techniques are critical components of the software testing process, especially when conventional methods 
+like requirement-based testing fall short. 
+                *key experience based testing technology are error guessing,Exploratory testing, checklist-based Testing
+and Attack testing.
+
+           Formal testing:
+
+             *Formal testing is a type of software testing in which the testing of the software
+  is done with proper planning and with proper documentation of its test cases.
+             * It follows software testing life cycle(stlc)-requirement analysis, test planning, test cases documentation
+  test environment, test execution and test closure.
+
+
+      2, checklist based testing;
+
+               *This technique involves using pre-defined checklists and derived from past projects or industry 
+    best practices, to guide the testing process.
+               *The checklists serve as a reminder of common test scenarios, potential vulnerabilities, and areas to focus on during testing.
+               * It works on creation ,documentation, updates and execution.
+               *To verify each item on the checklist, ensuring coverage and completeness
+    ex: login functionality and payment processing
